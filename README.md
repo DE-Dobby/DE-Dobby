@@ -31,7 +31,12 @@
 
 | Project | Summary | Type | Link | Date |
 |---------|---------|------|------|------|
+| ![](https://img.shields.io/badge/PyIceberg-00BFFF?style=for-the-badge&logo=python&logoColor=white) | Stopped `expire_snapshots()` from writing a new metadata version when no snapshot is expired. | Bug Fix (merged) | [PR](https://github.com/apache/iceberg-python/pull/4638) | 26.12 |
+| ![](https://img.shields.io/badge/PyIceberg-00BFFF?style=for-the-badge&logo=python&logoColor=white) | Add `clean_expired_metadata()` to remove unused schemas and partition specs when expiring snapshots. | Feature (approved) | [PR](https://github.com/apache/iceberg-python/pull/4636) | 26.12 |
+| ![](https://img.shields.io/badge/PyIceberg-00BFFF?style=for-the-badge&logo=python&logoColor=white) | Fix negated predicates matching rows from files that lack a newly added column. | Bug Fix (in review) | [PR](https://github.com/apache/iceberg-python/pull/4614) | 26.12 |
 | ![](https://img.shields.io/badge/Iceberg--Rust-00BFFF?style=for-the-badge&logo=rust&logoColor=white) | Add a scan option to ignore recorded delete-file sizes. | Feature (in review) | [PR](https://github.com/apache/iceberg-rust/pull/3811) | 26.12 |
+| ![](https://img.shields.io/badge/Polaris-5B4FE9?style=for-the-badge&logo=apache&logoColor=white) | Add a getting-started guide for SeaweedFS. | Docs (in review) | [PR](https://github.com/apache/polaris/pull/6363) | 26.12 |
+| ![](https://img.shields.io/badge/StarRocks-F5B800?style=for-the-badge) | Load the latest Iceberg table for metadata table scans. | Bug Fix (in review) | [PR](https://github.com/StarRocks/starrocks/pull/85941) | 26.12 |
 | ![](https://img.shields.io/badge/PyIceberg-00BFFF?style=for-the-badge&logo=python&logoColor=white) | Reported the "Failed to delete metadata file" warning on every commit with a REST catalog. | Bug Report | [Issue](https://github.com/apache/iceberg-python/issues/4612) | 26.12 |
 | ![](https://img.shields.io/badge/integrity--plane-555555?style=for-the-badge&logo=rust&logoColor=white) | Refused encoded separators and malformed escapes in request paths. | Bug Fix | [PR](https://github.com/JeonDaehong/integrity-plane/pull/25) | 26.11 |
 | ![](https://img.shields.io/badge/comio-3776AB?style=for-the-badge&logo=python&logoColor=white) | Fixed `TextFileReader.read()` returning a list instead of a `Page`. | Bug Fix | [PR](https://github.com/sdkim96/comio/pull/2) | 26.06 |
