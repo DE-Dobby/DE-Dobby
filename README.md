@@ -21,7 +21,7 @@
 
 | Project | Summary | Stack |
 |---------|---------|-------|
-| [spark-auto-remediation](https://github.com/DE-Dobby/spark-auto-remediation) | Classifies why a Spark job failed, adjusts the one setting that matches the cause, and re-runs it through Airflow. | Spark, Airflow, Kubernetes |
+| [job-remediator](https://github.com/DE-Dobby/job-remediator) | Classifies why a job failed, changes the one setting that matches the cause, and re-runs it. Spark on Airflow first. | Spark, Airflow, Kubernetes |
 | [cdc-pipeline-flink](https://github.com/DE-Dobby/cdc-pipeline-flink) | CDC pipeline from MySQL binlog through Debezium and Kafka into Iceberg, comparing Avro and Protobuf. | Flink, Kafka, Debezium, Iceberg |
 | [jev-rag-cost-benchmark](https://github.com/DE-Dobby/jev-rag-cost-benchmark) | Benchmark of a cheap-model-first cascade for RAG hallucination detection. | Python |
 
