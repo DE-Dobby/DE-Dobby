@@ -1,7 +1,7 @@
-<img src="https://capsule-render.vercel.app/api?type=soft&color=24292E&height=120&section=header&text=Daesung%20Kim%20%C2%B7%20Data%20Engineer&fontColor=ffffff&fontSize=32" width="100%" alt="Daesung Kim · Data Engineer" />
+<img src="https://capsule-render.vercel.app/api?type=soft&color=24292E&height=120&section=header&text=Daeseong%20Kim%20%C2%B7%20Data%20Engineer&fontColor=ffffff&fontSize=32" width="100%" alt="Daeseong Kim · Data Engineer" />
 
 <p align="center">
-  <strong>Hello! I'm Daesung Kim</strong><br>
+  <strong>Hello! I'm Daeseong Kim</strong><br>
   <strong>Data Engineer with 9 years of experience.</strong>
 </p>
 
